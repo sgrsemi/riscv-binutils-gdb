@@ -2636,6 +2636,16 @@ const struct riscv_opcode riscv_opcodes[] =
 {"xl.vqmaccus.vv", 0, INSN_CLASS_XXLVQMACC,  "Vd,Vs,Vt", MATCH_XLVQMACCUS, MASK_XLVQMACCUS, match_opcode, 0 },
 {"xl.vqmaccsu.vv", 0, INSN_CLASS_XXLVQMACC,  "Vd,Vs,Vt", MATCH_XLVQMACCSU, MASK_XLVQMACCSU, match_opcode, 0 },
 
+/* Vendor-specific RAE xnice scalar floating-point instructions.  */
+{"rae_xnice_fadd", 32, INSN_CLASS_XNICE, "d,s,t", MATCH_RAE_XNICE_FADD, MASK_RAE_XNICE_FADD, match_opcode, 0 },
+{"rae_xnice_fsub", 32, INSN_CLASS_XNICE, "d,s,t", MATCH_RAE_XNICE_FSUB, MASK_RAE_XNICE_FSUB, match_opcode, 0 },
+{"rae_xnice_fmul", 32, INSN_CLASS_XNICE, "d,s,t", MATCH_RAE_XNICE_FMUL, MASK_RAE_XNICE_FMUL, match_opcode, 0 },
+{"rae_xnice_fdiv", 32, INSN_CLASS_XNICE, "d,s,t", MATCH_RAE_XNICE_FDIV, MASK_RAE_XNICE_FDIV, match_opcode, 0 },
+{"rae_xnice_i2f",  32, INSN_CLASS_XNICE, "d,s,t", MATCH_RAE_XNICE_I2F,  MASK_RAE_XNICE_I2F,  match_opcode, 0 },
+{"rae_xnice_f2i",  32, INSN_CLASS_XNICE, "d,s,t", MATCH_RAE_XNICE_F2I,  MASK_RAE_XNICE_F2I,  match_opcode, 0 },
+{"rae_xnice_slt",  32, INSN_CLASS_XNICE, "d,s,t", MATCH_RAE_XNICE_SLT,  MASK_RAE_XNICE_SLT,  match_opcode, 0 },
+{"rae_xnice_sgt",  32, INSN_CLASS_XNICE, "d,s,t", MATCH_RAE_XNICE_SGT,  MASK_RAE_XNICE_SGT,  match_opcode, 0 },
+
 /* Vendor-specific (CORE-V) Xcvbitmanip instructions.  */
 {"cv.extractr",     0, INSN_CLASS_XCVBITMANIP, "d,s,t", MATCH_CV_EXTRACTR, MASK_CV_EXTRACTR, match_opcode, 0},
 {"cv.extractur",    0, INSN_CLASS_XCVBITMANIP, "d,s,t", MATCH_CV_EXTRACTUR, MASK_CV_EXTRACTUR, match_opcode, 0},
